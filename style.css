@@ -336,3 +336,22 @@ body.loading { overflow: hidden; }
     word-break: normal !important;
   }
 }
+
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+main {
+  overflow-x: clip;
+}
+
+.marquee {
+  margin-left: 0;
+  margin-right: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .marquee { margin-inline: 0; }
+}
